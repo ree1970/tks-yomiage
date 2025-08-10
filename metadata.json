@@ -1,0 +1,6 @@
+{
+  "name": "Copy of Japanese Text to Speech",
+  "description": "An application that converts Japanese text into natural-sounding speech using the browser's Web Speech API. Users can input text, load it for synthesis, play, pause, and reset.",
+  "requestFramePermissions": [],
+  "prompt": ""
+}
